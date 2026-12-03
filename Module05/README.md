@@ -23,3 +23,14 @@ The measured no-index and indexed plans are distinct; benchmark evidence records
 ## Evidence integrity
 
 The deterministic build and benchmark are reproducible. A neighbour gate and harvest discussion are not claimed here; add them only after the actual pod activity.
+
+## Learning goals and evidence
+
+| Learning goal | Evidence |
+|---|---|
+| Identify functional dependencies and candidate keys from stated business rules, distinguishing domain rules from patterns in a small sample. | [Functional-dependency analysis](normalization-notes.md#round-1--functional-dependencies) |
+| Explain insertion, update, and deletion anomalies caused by redundant table designs. | [Anomaly demonstrations](normalization-notes.md#round-2--anomalies) · [Anomaly script](anomalies.py) |
+| Normalize a relation into a 3NF design and verify that the normalized schema preserves the source records and foreign-key integrity. | [Build and normalization results](normalization-notes.md#round-3--build-and-normalize) · [Build script](build.py) |
+| Compare normalized and denormalized reporting queries using query plans and repeatable measurements. | [Report-query benchmark](normalization-notes.md#round-4--compare-report-queries) · [Benchmark script](benchmark.py) |
+| Evaluate write fan-out and storage costs, then justify whether denormalization is worthwhile for the measured workload. | [Write/storage measurements](normalization-notes.md#round-5--write-and-storage-costs) · [Decision memo](decision-memo.md) |
+
