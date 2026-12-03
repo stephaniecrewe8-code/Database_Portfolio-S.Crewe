@@ -121,3 +121,16 @@ Fill these in with evidence from your own coursework and runs:
 ## Evidence integrity
 
 Code examples and expected dataset sizes are reproducible aids. Do not present another student's output, timing, prompt history, or discussion as your own. Query-plan wording and performance measurements may differ on your computer. Replace or supplement existing result notes only with output you have personally reproduced and can explain.
+
+## Learning goals and evidence
+
+| Learning goal | Evidence |
+|---|---|
+| Build and verify a reproducible relational dataset and explain its structure and basic invariants. | [Dataset setup](setup.sql) · [Verification script](verify_setup.py) |
+| Read query plans and explain how indexes, scans, searches, and composite-index column order affect query execution. | [Query-plan safari](plan_safari.py) · [Index benchmark](task2_index_benchmark.py) · [Leading-column demonstration](task2b_leading_column.py) · [SQL notes](sql-notes.md) |
+| Check whether a query answers the intended question, including edge cases, rather than only checking whether it executes. | [Task 1 query checks](task1_llm_query_gates.py) · [Query results](query-results.md) |
+| Explain how parameter binding prevents SQL injection by separating user input from SQL commands. | [Injection demonstration](injection_demo.py) |
+| Apply selection, projection, and joins using relational algebra, and distinguish set semantics from SQL's duplicate-preserving behaviour. | [Relational algebra exercise](task4_relational_algebra.py) |
+| Compare grouped, correlated-subquery, and window-function approaches and interpret measured plans and timings. | [Window vs. correlated exercise](task5_window_vs_correlated.py) |
+| Explain the effect of SQL clause placement, including WHERE, HAVING, window filtering, and LEFT JOIN conditions. | [Clause-order checks](clause_order_checks.py) |
+
