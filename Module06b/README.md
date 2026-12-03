@@ -14,3 +14,15 @@ Key lesson: flexible JSON is still a schema. CHECK(json_valid(meta)) enforces va
 
 
 Run results are in [engine-notes.md](engine-notes.md) and [decision-record.md](decision-record.md). Reusable scripts and reference notes were imported from [Michael's Module 06b work](https://github.com/MichaelKonsduAmpadu/michael-sql.portfolio/tree/main/Module06b). The instructor's PostgreSQL server observations remain pending because no server demonstration or session result was available to record.
+
+## Learning goals and evidence
+
+| Learning goal | Evidence |
+|---|---|
+| Validate semi-structured JSON data and use expression indexes that match the expressions used by queries. | [JSON metadata bench](engine-notes.md#bench-1--json-metadata) · [JSON benchmark script](json_bench.py) |
+| Compare key-value storage with relational storage for read and write workloads, and explain why results depend on the access pattern and implementation. | [Key-value comparison](engine-notes.md#bench-2--key-value-operations) · [Comparison script](kv_compare.py) |
+| Explain ACID and BASE properties and apply them to operational data and refreshable analytical copies. | [ACID and BASE notes](concepts.md#acid-and-base) |
+| Explain the CAP trade-off in the context of distributed systems and distinguish it from a standalone local database. | [CAP notes](concepts.md#cap-theorem) |
+| Choose storage engines by workload and document the trade-offs, limitations, and stale-copy behaviour. | [Engine notes](engine-notes.md) · [Engine decision record](decision-record.md) |
+| Identify which conclusions still require evidence from an actual PostgreSQL server demonstration. | [PostgreSQL evidence status](engine-notes.md#bench-3--postgresql-server) · [Decision record](decision-record.md) |
+
