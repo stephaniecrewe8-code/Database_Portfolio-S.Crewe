@@ -20,3 +20,15 @@ Generated database, CSV and Parquet files are local artefacts; do not commit the
 
 
 Run evidence from 2026-11-12 is recorded in [duckdb-notes.md](duckdb-notes.md) and [decision-memo.md](decision-memo.md). These scripts and the note structure were imported from [Michael's Module 06a work](https://github.com/MichaelKonsduAmpadu/michael-sql.portfolio/tree/main/Module06a). The local timings were captured in a Windows-hosted environment; rerun them on the course laptop if your submission requires your own-machine measurements.
+
+## Learning goals and evidence
+
+| Learning goal | Evidence |
+|---|---|
+| Prepare a larger historical dataset and verify its row count and aggregate values. | [History preparation evidence](duckdb-notes.md#round-1--build-the-history) · [Preparation script](prepare.py) |
+| Convert analytical data to Parquet and compare its size and consistency with the source database. | [Parquet conversion evidence](duckdb-notes.md#round-2--convert-to-parquet) · [Parquet export script](to_parquet.py) |
+| Inspect and interpret analytical query plans in DuckDB and SQLite. | [Query-plan evidence](duckdb-notes.md#round-3--inspect-the-plans) · [Plan script](plan.py) |
+| Benchmark analytical scans in DuckDB and SQLite and explain why the result is workload- and machine-dependent. | [Analytical race results](duckdb-notes.md#round-4--race-the-analytical-queries) · [Race script](race.py) |
+| Identify the OLTP/OLAP boundary by comparing row writes, batched writes, and point lookups. | [OLTP boundary measurements](duckdb-notes.md#round-5--find-the-oltp-boundary) · [Boundary script](boundary.py) |
+| Design and verify a refresh process for an analytical snapshot, including visible refresh status and compression trade-offs. | [Refresh checks and ZSTD results](duckdb-notes.md#refresh-verification-homework) · [Refresh decision memo](decision-memo.md) · [Stretchers script](stretchers.py) |
+
